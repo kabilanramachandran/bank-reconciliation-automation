@@ -1,0 +1,12 @@
+reference,counterparty,book_amount_aed,statement_amount_aed,age_days,difference,status
+REF-1030,Rent,59571.98,52617.1,52,6954.88,Break
+REF-1049,Supplier payments,5932.62,12082.13,8,-6149.51,Break
+REF-1048,Rent,36546.2,30521.26,15,6024.94,Break
+REF-1010,Customer receipts,126426.8,121018.13,29,5408.67,Break
+REF-1041,Rent,61877.87,57447.49,72,4430.38,Break
+REF-1031,Utilities,7638.71,3656.17,65,3982.54,Break
+REF-1039,Payroll,70328.61,73795.77,20,-3467.16,Break
+REF-1038,Supplier payments,143388.5,140223.99,23,3164.51,Break
+REF-1047,Rent,25722.45,24863.97,62,858.48,Break
+REF-1046,Payroll,27838.44,28691.57,45,-853.13,Break
+REF-1001,Customer receipts,80836.6,81063.51,58,-226.91,Break
